@@ -525,12 +525,17 @@ The objective of this demo project is to simulate a collaborative environment wh
 
 142. Troy
     - Keep on keeping up
+    - 
 
 143. Andrew Mignone
   - buh??
     - Keep on keeping up
 
 300. Spartains!
+143. Spartains!
 
-500. Dominic Hurtado
+144. Dominic Hurtado
   - Update.
+
+145. Bradley
+  - Wait... who are you?
