@@ -498,5 +498,9 @@ The objective of this demo project is to simulate a collaborative environment wh
 13. Gregory Pelletier
  1. :-)
 
+<<<<<<< HEAD
 
 15969. Bradley Musinski
+=======
+ 14 Andrew Mignone :3
+>>>>>>> 07f28a67ca07bee263639ae2dea713cffa29f4c8
