@@ -526,13 +526,18 @@ The objective of this demo project is to simulate a collaborative environment wh
 142. Troy
     - Keep on keeping up
 
-300. Spartains!
+143. Andrew Mignone
+  - buh??
+    - Keep on keeping up
 
-144. Dominic Hurtado
+144. Spartains!
+145. you all should fail the class! Also, i kick puppies
+
+146. Dominic Hurtado
   - Update.
 
-145. Bradley
+147. Bradley
   - Wait... who are you?
 
-500. Chris Chapman
+148. Chris Chapman
     - Silver surfer should try some bronzer
