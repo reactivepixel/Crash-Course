@@ -528,3 +528,9 @@ The objective of this demo project is to simulate a collaborative environment wh
 
 143. Andrew Mignone
   - buh??
+    - Keep on keeping up
+
+300. Spartains!
+
+500. Dominic Hurtado
+  - Update.
